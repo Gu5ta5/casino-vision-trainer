@@ -1,0 +1,75 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local environment/config
+.env
+.env.*
+!.env.example
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and debug output
+*.log
+logs/
+debug/
+tmp/
+temp/
+
+# Large ML/data artifacts
+# Keep the dataset config, but do not publish the raw image/label data by default.
+datasets/cards/images/
+datasets/cards/labels/
+*.cache
+
+# YOLO/Ultralytics training outputs
+runs/
+weights/
+*.onnx
+*.engine
+*.tflite
+*.mlpackage
+
+# Model weights are usually too large for normal Git hosting.
+# If your teacher needs the trained model in the repo, force-add it with:
+#   git add -f models/cards.pt
+models/*.pt
+models/*.pth
+
+# Generated media/snapshots
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+
+# But allow documentation images if you create this folder later.
+!docs/
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.webp
